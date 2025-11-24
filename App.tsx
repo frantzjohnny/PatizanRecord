@@ -5,9 +5,12 @@ import { AdminDashboard } from './pages/AdminDashboard';
 import { AdminLogin } from './pages/AdminLogin';
 import { AdminProfile } from './pages/AdminProfile';
 
+import { MusicPlayer } from './components/MusicPlayer';
+
 const App: React.FC = () => {
   return (
     <Router>
+      <MusicPlayer />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/login" element={<AdminLogin />} />
